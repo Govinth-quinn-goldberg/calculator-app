@@ -1,0 +1,56 @@
+.container {
+  max-width: 600px;
+  margin: 60px auto;
+  padding: 20px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.container h1 {
+  font-size: 36px;
+  margin-bottom: 5px;
+}
+
+.container p {
+  color: #777;
+  margin-bottom: 30px;
+}
+
+.calculator {
+  background: #f4f4f4;
+  padding: 25px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input, select {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+button {
+  padding: 12px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+.calculator h2 {
+  margin-bottom: 0;
+}
+
+.history {
+  margin-top: 35px;
+  text-align: left;
+}
